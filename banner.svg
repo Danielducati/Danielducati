@@ -1,0 +1,34 @@
+<svg width="880" height="220" viewBox="0 0 880 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#0F263D"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1E3A5F" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="880" height="220" rx="14" fill="url(#bgGrad)"/>
+  <rect width="880" height="220" rx="14" fill="url(#grid)"/>
+
+  <!-- Badge izquierdo -->
+  <rect x="36" y="34" width="44" height="44" rx="10" fill="#2DD4BF"/>
+  <text x="58" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0B192C">DD</text>
+
+  <text x="94" y="51" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#94A3B8">FULL STACK &amp; AI BUILDER</text>
+  <text x="94" y="70" font-family="Consolas, monospace" font-size="13" fill="#2DD4BF">Construyo con código, datos e IA</text>
+
+  <!-- Nombre y título -->
+  <text x="36" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">Daniel (Danielducati)</text>
+  <text x="36" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#CBD5E1">Practicante de Desarrollo de Software · Full Stack · ML &amp; Prompt Engineering</text>
+
+  <!-- Caja terminal derecha -->
+  <rect x="575" y="42" width="268" height="136" rx="10" fill="#091322" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="595" y="70" font-family="Consolas, monospace" font-size="12.5" fill="#94A3B8">$ whoami --stack</text>
+  <text x="595" y="96" font-family="Consolas, monospace" font-size="12.5" fill="#34D399">✓ TS · JS · Python · C#</text>
+  <text x="595" y="118" font-family="Consolas, monospace" font-size="12.5" fill="#34D399">✓ React · Angular · Node.js</text>
+  <text x="595" y="140" font-family="Consolas, monospace" font-size="12.5" fill="#38BDF8">✓ PostgreSQL · Docker · GitHub</text>
+  <text x="595" y="162" font-family="Consolas, monospace" font-size="12.5" fill="#FBBF24">⚡ AI-Assisted Dev &amp; Docs</text>
+</svg>
