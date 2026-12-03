@@ -54,9 +54,7 @@ Soy practicante de desarrollo de software apasionado por crear aplicaciones web 
 
 | Proyecto | Descripción | Repositorios |
 | :--- | :--- | :--- |
-| **Highsoft SENA · Highlife Spa** *(Etapa lectiva)* | Aplicación web Full Stack desarrollada durante mi formación técnica para la gestión de Highlife Spa. | [Backend (JS)](https://github.com/Danielducati/backend-highsoft-sena) · [Frontend (TS)](https://github.com/Danielducati/frontend-highsoft-sena) |
-
----
+| **High Soft · Highlife Spa** *(Etapa lectiva SENA)* | Plataforma web Full Stack diseñada para eliminar el **solapamiento de citas** y centralizar la operación de Highlife Spa: control de disponibilidad y horarios de especialistas, novedades, cotizaciones, ventas y dashboard analítico con exportación PDF/Excel. | [Backend (Node/Prisma)](https://github.com/Danielducati/backend-highsoft-sena) · [Frontend (React/TS)](https://github.com/Danielducati/frontend-highsoft-sena) |
 
 ### Actividad en GitHub
 
