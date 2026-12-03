@@ -1,6 +1,6 @@
 <!-- Banner SVG -->
 <p align="center">
-  <img src="./banner.svg" alt="Banner de Danielducati" width="100%" />
+  <img src="./stats.svg" alt="Estadísticas de GitHub" width="100%" />
 </p>
 
 <!-- Badges de contacto y estado -->
