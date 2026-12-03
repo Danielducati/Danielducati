@@ -1,14 +1,14 @@
 <!-- Banner SVG -->
 <p align="center">
-  <img src="./stats.svg" alt="Estadísticas de GitHub" width="100%" />
+  <img src="./banner.svg" alt="Banner de Daniel Jaramillo" width="100%" />
 </p>
 
 <!-- Badges de contacto y estado -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-Daniel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/daniel-jaramillo-barrera-172585373/">
+    <img src="https://img.shields.io/badge/LinkedIn-Daniel_Jaramillo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Ubicación-Colombia_(GMT--5)-1E293B?style=flat-square" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/Ubicación-Medellín,_Colombia_(GMT--5)-1E293B?style=flat-square" alt="Ubicación" />
   <img src="https://img.shields.io/badge/Estado-Practicante_de_Desarrollo-10B981?style=flat-square" alt="Estado" />
 </p>
 
@@ -54,13 +54,12 @@ Soy practicante de desarrollo de software apasionado por crear aplicaciones web 
 
 | Proyecto | Descripción | Repositorios |
 | :--- | :--- | :--- |
-| **Highsoft SENA** *(Etapa lectiva)* | Aplicación web Full Stack desarrollada durante mi formación técnica para *[escribe aquí en una frase qué resuelve]*. | [Backend (JS)](https://github.com/Danielducati/backend-highsoft-sena) · [Frontend (TS)](https://github.com/Danielducati/frontend-highsoft-sena) |
+| **Highsoft SENA · Highlife Spa** *(Etapa lectiva)* | Aplicación web Full Stack desarrollada durante mi formación técnica para la gestión de Highlife Spa. | [Backend (JS)](https://github.com/Danielducati/backend-highsoft-sena) · [Frontend (TS)](https://github.com/Danielducati/frontend-highsoft-sena) |
 
 ---
 
 ### Actividad en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Danielducati&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danielducati&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="./stats.svg" alt="Estadísticas de GitHub de Danielducati" width="100%" />
 </p>
