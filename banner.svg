@@ -15,13 +15,13 @@
 
   <!-- Badge izquierdo -->
   <rect x="36" y="34" width="44" height="44" rx="10" fill="#2DD4BF"/>
-  <text x="58" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0B192C">DD</text>
+  <text x="58" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0B192C">DJ</text>
 
   <text x="94" y="51" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#94A3B8">FULL STACK &amp; AI BUILDER</text>
   <text x="94" y="70" font-family="Consolas, monospace" font-size="13" fill="#2DD4BF">Construyo con código, datos e IA</text>
 
   <!-- Nombre y título -->
-  <text x="36" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">Daniel (Danielducati)</text>
+  <text x="36" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">Daniel Jaramillo</text>
   <text x="36" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#CBD5E1">Practicante de Desarrollo de Software · Full Stack · ML &amp; Prompt Engineering</text>
 
   <!-- Caja terminal derecha -->
