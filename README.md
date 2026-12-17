@@ -9,14 +9,14 @@
     <img src="https://img.shields.io/badge/LinkedIn-Daniel_Jaramillo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Ubicación-Medellín,_Colombia_(GMT--5)-1E293B?style=flat-square" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Estado-Practicante_de_Desarrollo-10B981?style=flat-square" alt="Estado" />
+  <img src="https://img.shields.io/badge/Rol-Desarrollador_Junior-10B981?style=flat-square" alt="Rol" />
 </p>
 
 ---
 
 ### En pocas palabras
 
-Soy practicante de desarrollo de software apasionado por crear aplicaciones web funcionales de principio a fin. Combino bases de desarrollo **Full Stack** (frontend, backend y bases de datos) con flujos modernos de **Machine Learning**, **Prompt Engineering** y **desarrollo asistido por IA (Vibecoding)** para construir y prototipar soluciones rápido, cuidando siempre la **documentación** y la claridad del proyecto.
+Soy **desarrollador de software Junior** apasionado por crear aplicaciones web funcionales de principio a fin. Combino bases sólidas de desarrollo **Full Stack** (frontend, backend y bases de datos) con flujos modernos de **Machine Learning**, **Prompt Engineering** y **desarrollo asistido por IA (Vibecoding)** para construir y prototipar soluciones rápido, cuidando siempre la **documentación** y la claridad del proyecto.
 
 ---
 
